@@ -13,4 +13,12 @@ Het is eerste wat in mij op kwam na het opzoeken van inspiratie, was om een anim
 > https://codepen.io/hzlo/pen/WNwQePb 
 
 
+## Hover animatie op een image
+Vervolgens dacht ik aan een animatie op een image.
+
+> https://codepen.io/RayanSp/pen/NWooWbv
+
+Echter vond ik dit niet zo heel mooi en creatief dus ben ik toch teruggevallen op een text animatie. 
+
+
 
