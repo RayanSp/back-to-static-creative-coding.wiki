@@ -21,4 +21,12 @@ Vervolgens dacht ik aan een animatie op een image.
 Echter vond ik dit niet zo heel mooi en creatief dus ben ik toch teruggevallen op een text animatie. 
 
 
+## Cursor trai;
+
+Vervolgens dacht ik aan een gradient cursor trail, die ook een beetje blurry is. 
+
+Voor alle 3 de ideeën heb ik schetsen gemaakt. 
+
+
+
 
